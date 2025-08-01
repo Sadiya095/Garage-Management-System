@@ -1,2 +1,1 @@
-# Garage-Management-System
-The Garage Management System is a software application developed to streamline and automate the day-to-day operations of a vehicle service garage. This system provides an efficient platform for managing vehicle service requests, customer details, mechanics' assignments, billing, inventory of spare parts, and service history.
+The Garage Management System is a valuable tool for automotive repair facilities, helping them deliver top-notch service, increase operational efficiency, and build lasting customer relationships. With its user-friendly interface and powerful features, GMS empowers garages to thrive in a competitive market while ensuring a seamless and satisfying experience for both customers and staff.
